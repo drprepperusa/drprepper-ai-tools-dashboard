@@ -7680,6 +7680,25 @@
     "lastReviewed": "2026-11-28T06:01:31-08:00"
   },
   {
+    "priority": "Medium",
+    "aluma": "Potential fit for reviewed project and equipment-rental posts, using approved photos and factual project details only.",
+    "next": "Start with draft-only content using public service information. Before connecting a profile, inspect OAuth permissions, revocation and data retention; test that scheduling and publishing require approval of the exact text. No unattended posts, outreach or customer information; measure qualified inquiries before paying for analytics.",
+    "name": "ContentIn for Agents",
+    "category": "LinkedIn content / approval-gated publishing",
+    "summary": "MCP service for scheduling and publishing LinkedIn posts through the official API. The vendor describes per-post confirmation, free publishing up to two posts daily and 30 monthly per profile, and paid voice/history/analytics tools from $29 monthly per profile. Homepage verified November 29, 2026; integration not tested.",
+    "drprepper": "Could turn verified DR PREPPER USA fulfillment tips and warehouse process stories into a reviewed LinkedIn content queue for 3PL prospecting, without copying drafts between apps.",
+    "postUrl": "https://contentin.io/linkedin-for-ai-agents/",
+    "toolUrl": "https://contentin.io/linkedin-for-ai-agents/",
+    "extraLinks": [
+      {
+        "label": "MCP setup and permissions",
+        "url": "https://contentin.io/linkedin-mcp-server/setup/"
+      }
+    ],
+    "firstSeen": "2026-11-29T06:01:56-08:00",
+    "lastReviewed": "2026-11-29T06:01:56-08:00"
+  },
+  {
     "priority": "High",
     "aluma": "Could supervise long-running lead and project research from the field, with outreach and tracker writes still held behind explicit approvals.",
     "next": "Test in a disposable local repo with one Codex task. Verify release signing, relay/self-host options, transcript storage, approval semantics, ACP compatibility, and mobile notification behavior before connecting production repos, credentials, or business systems.",
@@ -8365,6 +8384,25 @@
     ],
     "firstSeen": "2026-07-20T06:06:03-07:00",
     "lastReviewed": "2026-07-20T06:06:03-07:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Possible rental-inquiry campaign planning aid once service territory, equipment availability and lead tracking are verified.",
+    "next": "Evaluate a public-website brief before connecting ad accounts or starting a paid trial. Independently verify paused creation, account permissions, spend limits, approval boundaries and conversion tracking; require DJ approval before any subscription, campaign creation or spend. Treat competitor longevity and illustrative testimonials as marketing signals, not ROI proof.",
+    "name": "AdsGroom",
+    "category": "Paid acquisition / approval-gated campaign planning",
+    "summary": "Website-to-campaign planning tool for Meta and Google Search, including creative and landing-page generation. Vendor says campaigns are created paused and spend changes require approval. Starter is listed at €49 monthly excluding VAT and ad spend, with a card-required seven-day trial. Homepage verified November 29, 2026; campaign safety and results not independently tested.",
+    "drprepper": "Could prepare a DR PREPPER USA 3PL quote-request campaign from the public website, with reviewed service claims and a matching landing page. It is not an Amazon PPC tool for KF Goodies.",
+    "postUrl": "https://www.producthunt.com/products/adsgroom?launch=adsgroom",
+    "toolUrl": "https://adsgroom.pyratz.com/",
+    "extraLinks": [
+      {
+        "label": "Safety policy",
+        "url": "https://adsgroom.pyratz.com/safety"
+      }
+    ],
+    "firstSeen": "2026-11-29T06:01:56-08:00",
+    "lastReviewed": "2026-11-29T06:01:56-08:00"
   },
   {
     "priority": "Medium",
