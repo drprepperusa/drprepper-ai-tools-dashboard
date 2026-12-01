@@ -267,7 +267,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Nov 30, 2026 · 6:03 AM PST</div>
+      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 1, 2026 · 6:03 AM PST</div>
       <h1>AI tools worth tracking for DR Prepper operations.</h1>
       <p class="subhead">A lightweight dashboard for tools, prompts, courses, repos, and source posts shared in chat — organized by how they could help fulfillment, landing pages, lead gen, client portal work, and internal automation.</p>
 
@@ -276,8 +276,8 @@
           <h2>Status</h2>
           <p>This dashboard is now generated from <code>data/tools.json</code> and refreshed by a scheduled Hermes job. Use this page as the living reference point.</p>
           <div class="status-row">
-            <div class="metric"><div class="num">524</div><div class="label">tracked entries</div></div>
-            <div class="metric"><div class="num">497</div><div class="label">categories</div></div>
+            <div class="metric"><div class="num">526</div><div class="label">tracked entries</div></div>
+            <div class="metric"><div class="num">499</div><div class="label">categories</div></div>
             <div class="metric"><div class="num">208</div><div class="label">high priority now</div></div>
           </div>
         </section>
@@ -7997,6 +7997,19 @@
       },
       {
             "priority": "Medium",
+            "aluma": "Could produce internal walkthroughs of rental inquiry and quote workflows with non-sensitive sample data.",
+            "next": "Make one sandbox portal walkthrough with fictional data before considering purchase. Verify recording permissions, privacy, export quality, and narration accuracy. Use an approved OpenAI/Codex agent only; never capture credentials or customer records, buy labels, send messages, or change production orders during recording. Homepage probe returned 403; official pricing page was verified directly.",
+            "name": "RecPix",
+            "category": "Product tutorials / onboarding videos",
+            "summary": "Mac screen recorder with agent/MCP-directed web tutorials, narration, captions, and an editable timeline. Official pricing lists three free watermarked videos, then $49 once for two Macs and version 1 updates; macOS 15+ required. Surfaced in the December 1 assistant AI briefing; not hands-on tested.",
+            "drprepper": "Candidate for short PrepShip and client-portal onboarding videos using staged workflows, reducing repeated explanations of filters, shipment details, and billing navigation.",
+            "postUrl": "https://recpix.app/pricing/",
+            "toolUrl": "https://recpix.app/",
+            "firstSeen": "2026-12-01T06:03:45-08:00",
+            "lastReviewed": "2026-12-01T06:03:45-08:00"
+      },
+      {
+            "priority": "Medium",
             "aluma": "Lower direct fit for Aluma unless custom lead-gen or dashboard services grow enough to need production incident debugging; still relevant for safer internal automation uptime.",
             "next": "Treat as developer infrastructure, not a routine ops tool. Test on a non-sensitive staging service first, confirm probes are truly read-only, scrub captured values for secrets/customer data, and require incident approval before any production install.",
             "name": "HyperProbe",
@@ -8114,6 +8127,19 @@
             "postUrl": "https://replyt.co/",
             "firstSeen": "2026-06-27T06:04:50-07:00",
             "lastReviewed": "2026-06-27T06:04:50-07:00"
+      },
+      {
+            "priority": "Medium",
+            "aluma": "Possible fit for monitoring location-specific rental-service feedback and drafting responses for staff review.",
+            "next": "Compare existing manual review volume against per-location cost. Verify Google OAuth permissions, approval controls, cancellation terms, and privacy before connecting any profile. Start draft-only with human approval for every public reply, especially complaints; no automatic posting or card-required trial enrollment without approval.",
+            "name": "Responsly AI",
+            "category": "Reputation management / Google review replies",
+            "summary": "Google Business Profile review-management tool for collecting reviews and generating brand-voice replies. Current official pricing lists Basic at $10/month/location for 300 replies and Premium at $25 for 1,500, with a seven-day card-required trial. Surfaced in the December 1 assistant AI briefing; not hands-on tested. Distinct from responsly.com survey software.",
+            "drprepper": "Could reduce manual review monitoring and prepare consistent DR PREPPER USA responses while flagging complaints for staff follow-up; public replies must not reveal customer or shipment details.",
+            "postUrl": "https://responsly.ai/pricing",
+            "toolUrl": "https://responsly.ai/",
+            "firstSeen": "2026-12-01T06:03:45-08:00",
+            "lastReviewed": "2026-12-01T06:03:45-08:00"
       },
       {
             "priority": "Medium",
