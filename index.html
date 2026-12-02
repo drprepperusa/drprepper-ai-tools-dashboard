@@ -267,7 +267,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 1, 2026 · 6:03 AM PST</div>
+      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 2, 2026 · 6:02 AM PST</div>
       <h1>AI tools worth tracking for DR Prepper operations.</h1>
       <p class="subhead">A lightweight dashboard for tools, prompts, courses, repos, and source posts shared in chat — organized by how they could help fulfillment, landing pages, lead gen, client portal work, and internal automation.</p>
 
@@ -276,8 +276,8 @@
           <h2>Status</h2>
           <p>This dashboard is now generated from <code>data/tools.json</code> and refreshed by a scheduled Hermes job. Use this page as the living reference point.</p>
           <div class="status-row">
-            <div class="metric"><div class="num">526</div><div class="label">tracked entries</div></div>
-            <div class="metric"><div class="num">499</div><div class="label">categories</div></div>
+            <div class="metric"><div class="num">528</div><div class="label">tracked entries</div></div>
+            <div class="metric"><div class="num">501</div><div class="label">categories</div></div>
             <div class="metric"><div class="num">208</div><div class="label">high priority now</div></div>
           </div>
         </section>
@@ -6815,6 +6815,19 @@
       },
       {
             "priority": "Medium",
+            "aluma": "Could restrict prospect-research automations to approved app access while keeping outreach and customer-record changes behind review.",
+            "next": "Trial with a test account and read-only scope. Verify denied actions, revocation, audit completeness, credential handling, retention, and pricing before connecting business apps. Require explicit approval for sends, financial actions, or production writes.",
+            "name": "One — scoped app connections for AI agents",
+            "category": "Agent security / app permissions",
+            "summary": "App-connection layer offering action-scoped grants, revocation, and action records for AI agents, with CLI and MCP access. Official homepage verified; these are vendor-described controls, not independently tested security guarantees.",
+            "drprepper": "Potential way to restrict internal CRM and operations agents to approved actions instead of handing every agent broad app credentials. It must not become a second owner of order, billing, inventory, or shipping rules.",
+            "toolUrl": "https://www.withone.ai/",
+            "postUrl": "https://www.producthunt.com/products/one-11",
+            "firstSeen": "2026-12-02T06:02:13-08:00",
+            "lastReviewed": "2026-12-02T06:02:13-08:00"
+      },
+      {
+            "priority": "Medium",
             "aluma": "Marketing, social, design, and documentation skills could support project research, proposal pages, and outreach; legal/finance outputs must remain draft analysis with human review.",
             "next": "Build a minimal department-by-department shortlist and test each skill with non-sensitive data. Do not grant finance/legal plugins autonomous authority, and do not let agent bundles become the source of truth for billing, contracts, compliance, or production writes.",
             "name": "Rahul — Claude company skill org chart",
@@ -8153,6 +8166,19 @@
             "postUrl": "https://www.rankspot.ai/pricing",
             "firstSeen": "2026-11-17T06:02:11-08:00",
             "lastReviewed": "2026-11-17T06:02:11-08:00"
+      },
+      {
+            "priority": "Medium",
+            "aluma": "Potential training aid for rental quote objections and delivery-delay conversations using approved company terms.",
+            "next": "Request pricing and privacy/retention terms before a paid pilot. Test one fictional 3PL objection and one delivery complaint against approved SOPs; compare scores with a manager's rubric. Do not upload private customer records or use automated scores as sole employment decisions.",
+            "name": "Human+ — AI conversation roleplay",
+            "category": "Sales enablement / staff training",
+            "summary": "AI roleplay platform for practicing sales, price objections, customer service, and management conversations, with scenario-specific skill scoring and transcripts. Official site includes cold-call, price-pressure, and late-delivery examples; demo-led with no numeric price verified.",
+            "drprepper": "Useful candidate for rehearsing 3PL discovery calls, warehouse-service price objections, and late-delivery complaints before staff handle real prospects or customers.",
+            "toolUrl": "https://gethumanplus.ai/",
+            "postUrl": "https://www.producthunt.com/products/human-6",
+            "firstSeen": "2026-12-02T06:02:13-08:00",
+            "lastReviewed": "2026-12-02T06:02:13-08:00"
       },
       {
             "priority": "Medium",

@@ -5404,6 +5404,19 @@
     "lastReviewed": "2026-07-16T06:05:52-07:00"
   },
   {
+    "priority": "Medium",
+    "aluma": "Could restrict prospect-research automations to approved app access while keeping outreach and customer-record changes behind review.",
+    "next": "Trial with a test account and read-only scope. Verify denied actions, revocation, audit completeness, credential handling, retention, and pricing before connecting business apps. Require explicit approval for sends, financial actions, or production writes.",
+    "name": "One — scoped app connections for AI agents",
+    "category": "Agent security / app permissions",
+    "summary": "App-connection layer offering action-scoped grants, revocation, and action records for AI agents, with CLI and MCP access. Official homepage verified; these are vendor-described controls, not independently tested security guarantees.",
+    "drprepper": "Potential way to restrict internal CRM and operations agents to approved actions instead of handing every agent broad app credentials. It must not become a second owner of order, billing, inventory, or shipping rules.",
+    "toolUrl": "https://www.withone.ai/",
+    "postUrl": "https://www.producthunt.com/products/one-11",
+    "firstSeen": "2026-12-02T06:02:13-08:00",
+    "lastReviewed": "2026-12-02T06:02:13-08:00"
+  },
+  {
     "priority": "Watch",
     "aluma": "Potential separation for contractor-research agents and untrusted scraping dependencies, without giving them CRM or outbound-message authority.",
     "next": "Review threat model, connector coverage, credential substitution, audit access, model routing, and full hourly/storage/inference costs. Require OpenAI-only routing and prove denied writes, approval timeout, revocation, and recovery using a disposable test repository with synthetic data. No production accounts, customer data, provisioning, or spending without approval; never rely on a prompt as the permission barrier.",
@@ -8956,6 +8969,19 @@
     "postUrl": "https://livedemo.ai/",
     "firstSeen": "2026-07-27T06:13:42-07:00",
     "lastReviewed": "2026-07-27T06:13:42-07:00"
+  },
+  {
+    "priority": "Medium",
+    "aluma": "Potential training aid for rental quote objections and delivery-delay conversations using approved company terms.",
+    "next": "Request pricing and privacy/retention terms before a paid pilot. Test one fictional 3PL objection and one delivery complaint against approved SOPs; compare scores with a manager's rubric. Do not upload private customer records or use automated scores as sole employment decisions.",
+    "name": "Human+ — AI conversation roleplay",
+    "category": "Sales enablement / staff training",
+    "summary": "AI roleplay platform for practicing sales, price objections, customer service, and management conversations, with scenario-specific skill scoring and transcripts. Official site includes cold-call, price-pressure, and late-delivery examples; demo-led with no numeric price verified.",
+    "drprepper": "Useful candidate for rehearsing 3PL discovery calls, warehouse-service price objections, and late-delivery complaints before staff handle real prospects or customers.",
+    "toolUrl": "https://gethumanplus.ai/",
+    "postUrl": "https://www.producthunt.com/products/human-6",
+    "firstSeen": "2026-12-02T06:02:13-08:00",
+    "lastReviewed": "2026-12-02T06:02:13-08:00"
   },
   {
     "priority": "Medium",
