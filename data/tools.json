@@ -1566,6 +1566,19 @@
     "lastReviewed": "2026-08-30T06:04:05-07:00"
   },
   {
+    "priority": "Medium",
+    "aluma": "Potential staging-only QA for contractor research and draft-generation agents, including tests that prevent unapproved outreach.",
+    "next": "Evaluate a bounded synthetic staging agent with an approved cost cap and no production credentials. Runs invoke real actions: isolate email, shipping, inventory, and payment tools. Check complete scenario coverage and per-criterion evidence, and review cloud upload/retention settings before using operational traces.",
+    "name": "Rook for Agent Assurance",
+    "category": "AI agent testing / scenario trace evaluation",
+    "summary": "TestMu AI agent-testing workflow that derives scenarios from code or documentation and grades recorded tool calls, artifacts, and effects. Unverifiable criteria and incomplete runs must be distinguished from passing evidence.",
+    "drprepper": "Could strengthen internal automation release checks by testing whether agents respect approval gates and actually produce the required files or API effects, rather than accepting their completion claims.",
+    "toolUrl": "https://www.testmuai.com/agent-assurance/",
+    "postUrl": "https://github.com/LambdaTest/rook",
+    "firstSeen": "2026-12-04T06:02:07-08:00",
+    "lastReviewed": "2026-12-04T06:02:07-08:00"
+  },
+  {
     "priority": "High",
     "aluma": "Useful for Aluma scraper, lead-gen, and project-follow-up agents where the risk is not just a wrong answer but a wrong browse/write/outreach action.",
     "next": "Add a small scenario pack for one non-production Hermes workflow: expected source reads, forbidden sends/writes, approval checkpoints, and final report shape. Treat green scenario tests as preflight evidence, not permission to skip human review.",
@@ -3911,6 +3924,19 @@
     "lastReviewed": "2026-07-01T06:05:21-07:00"
   },
   {
+    "priority": "Watch",
+    "aluma": "Limited direct fit; contractor prospecting remains a separate workflow from consumer creator campaigns.",
+    "next": "Verification needed: confirm the live product, current pricing, creator-data provenance, permissions, and outreach controls before connecting accounts. Pilot with public product information only; require approval before messages, creator agreements, or campaign spending.",
+    "name": "hiCreator",
+    "category": "AI sales / marketing browser automation",
+    "summary": "Creator-marketing platform discussed in the daily AI briefing for product-link-based creator discovery, outreach, and campaign coordination. Official pages are indexed, but direct homepage verification failed with a TLS error during this review.",
+    "drprepper": "Potential KF Goodies product-promotion workflow: prepare a shortlist of relevant food creators and campaign drafts rather than manually coordinating disconnected research and outreach.",
+    "toolUrl": "https://hicreator.ai/",
+    "postUrl": "https://hicreator.ai/blog/what-is-hicreator",
+    "firstSeen": "2026-12-04T06:02:07-08:00",
+    "lastReviewed": "2026-12-04T06:02:07-08:00"
+  },
+  {
     "priority": "High",
     "aluma": "Useful for Aluma contractor/project prospecting if public lead lists are pre-qualified and every outbound sequence stays reviewed, consent-aware, and human-approved before sending.",
     "next": "Pilot with 25 public DR Prepper or Aluma prospects only after defining ICP, unsubscribe/compliance rules, inbox/domain limits, and a mandatory human approval step for every email. Do not connect real mailboxes for autonomous sending yet.",
@@ -6024,6 +6050,19 @@
     "postUrl": "https://www.producthunt.com/products/faylee",
     "firstSeen": "2026-10-31T06:02:21-07:00",
     "lastReviewed": "2026-10-31T06:02:21-07:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Could prepare reminders and draft follow-ups for contractor conversations while the existing project and prospect records remain authoritative.",
+    "next": "Verify account availability and connected-app permissions, then pilot read-only reminders with non-sensitive context. Require review before sending messages, purchases, or record changes; measure usage because delegated Codex/ChatGPT Work tasks count against plan allowances.",
+    "name": "ChatGPT Dots / proactive follow-up workflow",
+    "category": "Business assistant / follow-up drafting",
+    "summary": "OpenAI's December 2 announcement describes proactive assistants for ongoing responsibilities, commitment tracking, and follow-up drafting, with expanded availability on ChatGPT Plus and other plans.",
+    "drprepper": "Evaluate a small internal follow-up queue for sales promises, supplier quote reminders, and daily operational briefs. It should surface draft actions, not become a second CRM, shipping, or billing source of truth.",
+    "toolUrl": "https://chatgpt.com/",
+    "postUrl": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt/",
+    "firstSeen": "2026-12-04T06:02:07-08:00",
+    "lastReviewed": "2026-12-04T06:02:07-08:00"
   },
   {
     "priority": "Watch",
