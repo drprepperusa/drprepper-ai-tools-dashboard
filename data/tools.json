@@ -3139,6 +3139,29 @@
     "lastReviewed": "2026-07-04T06:04:02-07:00"
   },
   {
+    "priority": "Watch",
+    "aluma": "Could help attribute research-automation usage by workflow if an approved deployment preserves confidentiality.",
+    "next": "Review documentation and compare budget enforcement and log redaction using synthetic requests only. Keep the current approved OpenAI OAuth routing unchanged; any future gateway trial needs approval, an explicit OpenAI-only allowlist, disabled alternate-provider fallback, and verified data retention before credentials or business records are connected.",
+    "name": "Otari by Mozilla AI",
+    "category": "AI gateway / budgets and observability",
+    "summary": "Mozilla AI open-source gateway for model and MCP access with per-key budgets, access controls, request activity, and usage-cost reporting. Official site lists free self-hosted software with infrastructure costs and a 4.5% hosted top-up fee; provider usage costs remain separate.",
+    "drprepper": "Useful comparison point for internal automation spending limits and request-level failure diagnostics, especially where multiple scheduled jobs need separate budgets and attributable usage.",
+    "toolUrl": "https://otari.ai/",
+    "postUrl": "https://otari.ai/",
+    "extraLinks": [
+      {
+        "label": "Product Hunt discovery board",
+        "url": "https://www.producthunt.com/leaderboard/daily/2026/12/4"
+      },
+      {
+        "label": "Open-source repository",
+        "url": "https://github.com/mozilla-ai/otari"
+      }
+    ],
+    "firstSeen": "2026-12-05T06:05:19-08:00",
+    "lastReviewed": "2026-12-05T06:05:19-08:00"
+  },
+  {
     "priority": "Medium",
     "aluma": "Could reduce fragility for high-volume lead-gen or project-research automations by routing through one governed gateway instead of hardcoding provider clients per script.",
     "next": "Sandbox only with test keys and non-sensitive prompts. Review auth, logging, secret handling, rate limits, budget controls, and failure behavior before routing any production/customer-impacting automation through it.",
@@ -5600,6 +5623,19 @@
     ],
     "firstSeen": "2026-06-25T19:45:20-07:00",
     "lastReviewed": "2026-06-25T19:45:20-07:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Could structure project-research deliverables with source evidence and a reviewer checklist before sales staff use the results.",
+    "next": "Evaluate one synthetic, read-only operations-report task in an isolated workspace. Verify licensing, storage privacy, runner permissions, and exportable evidence; use only approved OpenAI models and retain human sign-off before production writes or outreach. Do not upload real business data to a public demo.",
+    "name": "SoduWork",
+    "category": "Agent workflow / evidence-based acceptance",
+    "summary": "Open-source public-beta workspace where people define acceptance criteria, agents execute and review work, and humans accept evidence-backed deliverables. The official site cautions users to evaluate it before production use.",
+    "drprepper": "Potential reference for repeatable internal operations reports and PrepShip development handoffs with explicit acceptance criteria, execution records, and human approval rather than chat-only completion claims.",
+    "toolUrl": "https://soduwork.ai/",
+    "postUrl": "https://www.producthunt.com/leaderboard/daily/2026/12/4",
+    "firstSeen": "2026-12-05T06:05:19-08:00",
+    "lastReviewed": "2026-12-05T06:05:19-08:00"
   },
   {
     "priority": "High",
