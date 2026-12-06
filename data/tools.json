@@ -6759,6 +6759,19 @@
     "postUrl": "https://x.com/roundtablespace/status/2062651859852988862"
   },
   {
+    "priority": "Watch",
+    "aluma": "Potential visual reference for equipment-rental landing pages and project presentations, subject to documentation and access verification.",
+    "next": "Verification needed: recheck the official site's TLS availability, documentation, pricing, privacy, and benchmark methodology. Do not install plugins, route work to this model, or upload business data; retain the approved OpenAI-only stack. If separately authorized, evaluate only a sanitized visual brief with accessibility, mobile performance, and maintainability checks.",
+    "name": "Juice-1 design model",
+    "category": "Design research / visual proposal reference",
+    "summary": "Pietro Schirano's public announcement describes a design-specialized model with a preview app, API, and agent integration. Performance comparisons are creator-reported. The linked official site failed secure-connection checks, so pricing, privacy, benchmark methodology, and integration details remain unverified.",
+    "drprepper": "Watchlist reference for DR PREPPER USA marketing-page visual directions. Any future operational-interface proposal must preserve approved information density, controls, status language, and backend authority rather than inventing workflows.",
+    "toolUrl": "https://tryjuice.ai/",
+    "postUrl": "https://x.com/skirano/status/2128907172826288167",
+    "firstSeen": "2026-12-06T06:02:34-08:00",
+    "lastReviewed": "2026-12-06T06:02:34-08:00"
+  },
+  {
     "priority": "High",
     "aluma": "Useful for polished Aluma proposal pages, project-intel dashboards, and sales-engineering explainers where the visual style needs to feel deliberate before design resources are involved.",
     "next": "Pick one restrained premium/logistics-compatible style and turn it into a DR Prepper DESIGN.md before building the new 3PL landing page; do not copy brands directly.",
@@ -8307,6 +8320,19 @@
   },
   {
     "priority": "Medium",
+    "aluma": "Potential fit for contractor calls and project handoffs when participants consent and project confidentiality is preserved.",
+    "next": "Test one consented, non-sensitive internal meeting. Verify transcript accuracy, owner assignments, workspace access, retention, and current plan eligibility before adoption. Keep CRM/Trello and backend business records authoritative; require human review before creating tasks or sending follow-ups.",
+    "name": "Notion Notetaker",
+    "category": "Meeting notes / action-item capture",
+    "summary": "Notion's built-in meeting transcription and summarization tool produces action items and keeps notes alongside team documents and projects. The December 1 release describes calendar-triggered capture, Zoom/Google Meet speaker labels, sharing defaults, consent notices, and transcript retention controls.",
+    "drprepper": "Could turn supplier calls and internal fulfillment meetings into reviewed action lists with owners, reducing lost follow-ups without replacing Trello or canonical order and billing records.",
+    "toolUrl": "https://www.notion.com/product/notetaker",
+    "postUrl": "https://www.notion.com/releases/2026-12-01",
+    "firstSeen": "2026-12-06T06:02:34-08:00",
+    "lastReviewed": "2026-12-06T06:02:34-08:00"
+  },
+  {
+    "priority": "Medium",
     "aluma": "Could capture consented rental and jobsite coordination meetings for human-reviewed action lists.",
     "next": "Pilot one non-sensitive meeting with recording consent. Verify retention, AI processing, pricing, and export accuracy before business recordings; require human review before CRM changes or outgoing follow-ups.",
     "name": "Spiik",
@@ -9533,16 +9559,22 @@
   },
   {
     "priority": "Medium",
-    "aluma": "Could help capture jobsite notes, bid context, and lead follow-ups faster, but only if sensitive project/customer details are handled under the right account and privacy settings.",
-    "next": "Test with non-sensitive supplier/warehouse notes first. Keep it as input assistance only; do not let dictated text post to customers, vendors, or Trello without human review.",
+    "aluma": "Could speed jobsite notes and bid follow-up drafts if project names are recognized correctly and confidentiality settings are appropriate.",
+    "next": "Compare Canto-2 against the current input workflow using non-sensitive product names, quantities, and mixed-language notes. Verify pricing, privacy, and device availability before adoption; retain the approved OpenAI agent stack and keep dictated messages, task updates, and operational writes human-reviewed.",
     "name": "Wispr Flow",
     "category": "Voice dictation / operator input",
-    "summary": "Cross-app voice dictation app for turning spoken notes into written text. The official site describes it as fast voice typing, and the pricing page shows a free tier plus Pro/team pricing around $12-$23/month depending on billing and plan.",
-    "drprepper": "Practical operator accelerator for supplier notes, receiving exceptions, warehouse instructions, customer follow-ups, and quick task-card context when typing slows the workflow down.",
+    "summary": "Cross-app voice dictation for turning spoken notes into written text. The November 24 Canto-2 announcement describes better dictionary handling for names and specialized terms and multilingual dictation; accuracy improvements are vendor-reported, not independently established here.",
+    "drprepper": "Practical input aid for supplier notes, receiving exceptions, warehouse instructions, and draft sales follow-ups. Custom vocabulary could help with product names, but quantities, prices, and SKU identifiers still need manual checking.",
     "toolUrl": "https://wisprflow.ai/",
     "postUrl": "https://wisprflow.ai/",
     "firstSeen": "2026-09-01T06:08:49-07:00",
-    "lastReviewed": "2026-09-01T06:08:49-07:00"
+    "lastReviewed": "2026-12-06T06:02:34-08:00",
+    "extraLinks": [
+      {
+        "label": "Canto-2 release announcement",
+        "url": "https://wisprflow.ai/post/introducing-canto-2"
+      }
+    ]
   },
   {
     "priority": "Medium",
