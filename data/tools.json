@@ -6513,6 +6513,19 @@
   },
   {
     "priority": "Watch",
+    "aluma": "Could support comparisons of estimating or lead-research software; contractor and equipment-rental competitor coverage still needs verification.",
+    "next": "Verification needed: confirm current pricing, privacy, and supported comparison scope before signup. Test two public software-vendor pages, manually check every actionable change against the official source, and distinguish annual commitments from monthly rates. Do not upload private quotes, connect business inboxes, or trigger outreach or purchasing automatically.",
+    "name": "Spyfolio",
+    "category": "Competitor research / public pricing monitoring",
+    "summary": "SaaS-focused competitor comparison tool that researches public pricing, plan limits, features, integrations, and onboarding with source links. Its official guide describes selected-pair monitoring emails every 48 hours when active; reports require sign-in. Suitability for non-software businesses is unproven.",
+    "drprepper": "Potential aid for comparing shipping, CRM, outreach, and internal-automation software on equivalent billing terms and usage limits. The evidence-linked monitoring pattern may inform a separate public 3PL-offer watch, but this tool has not demonstrated that use case.",
+    "toolUrl": "https://spyfolio.tech/",
+    "postUrl": "https://spyfolio.tech/ai-competitor-analysis-tool",
+    "firstSeen": "2026-12-07T06:03:22-08:00",
+    "lastReviewed": "2026-12-07T06:03:22-08:00"
+  },
+  {
+    "priority": "Watch",
     "aluma": "Possible fit for construction vendor portals or permit/admin workflows, but reliability and safety need proof before trusting it with operational actions.",
     "next": "Treat as watchlist only: verify pricing/security, test on a sandbox or read-only workflow, and require approval gates before any purchase, customer message, carrier booking, or production data change.",
     "name": "Coasty",
@@ -9128,6 +9141,19 @@
     "postUrl": "https://www.producthunt.com/r/p/1279161?app_id=339",
     "firstSeen": "2026-10-14T06:02:02-07:00",
     "lastReviewed": "2026-10-14T06:02:02-07:00"
+  },
+  {
+    "priority": "Medium",
+    "aluma": "Potential fit for branded rental capability statements, bid presentations, and project case studies.",
+    "next": "Pilot one sanitized 3PL proposal using the free plan. Verify privacy, sharing defaults, export quality, and access revocation before uploading business data. Keep quoted rates and terms sourced from approved records, retain immutable copies of accepted proposals, and require human approval before sharing; any AI connection must use the approved OpenAI lane.",
+    "name": "Xtensio",
+    "category": "Sales proposals / branded deliverables",
+    "summary": "Collaborative workspace for branded proposals, capability statements, decks, and reports, with AI drafting, reusable templates, live links, PDF exports, and engagement analytics. The verified pricing page lists three deliverables and one marked export on Free; Plus is $12 per person monthly or $120 per person annually.",
+    "drprepper": "Could standardize DR PREPPER USA prospect proposals and service-capability sheets, using a reviewed template instead of repeatedly rebuilding sales collateral. Live links can reduce attachment-version confusion.",
+    "toolUrl": "https://xtensio.com/",
+    "postUrl": "https://xtensio.com/pricing/",
+    "firstSeen": "2026-12-07T06:03:22-08:00",
+    "lastReviewed": "2026-12-07T06:03:22-08:00"
   },
   {
     "priority": "Medium",
