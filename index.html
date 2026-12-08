@@ -267,7 +267,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 7, 2026 · 6:03 AM PST</div>
+      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 8, 2026 · 6:05 AM PST</div>
       <h1>AI tools worth tracking for DR Prepper operations.</h1>
       <p class="subhead">A lightweight dashboard for tools, prompts, courses, repos, and source posts shared in chat — organized by how they could help fulfillment, landing pages, lead gen, client portal work, and internal automation.</p>
 
@@ -276,9 +276,9 @@
           <h2>Status</h2>
           <p>This dashboard is now generated from <code>data/tools.json</code> and refreshed by a scheduled Hermes job. Use this page as the living reference point.</p>
           <div class="status-row">
-            <div class="metric"><div class="num">539</div><div class="label">tracked entries</div></div>
-            <div class="metric"><div class="num">509</div><div class="label">categories</div></div>
-            <div class="metric"><div class="num">208</div><div class="label">high priority now</div></div>
+            <div class="metric"><div class="num">542</div><div class="label">tracked entries</div></div>
+            <div class="metric"><div class="num">512</div><div class="label">categories</div></div>
+            <div class="metric"><div class="num">209</div><div class="label">high priority now</div></div>
           </div>
         </section>
         <section class="panel note" aria-label="Operating rule">
@@ -4149,6 +4149,19 @@
       },
       {
             "priority": "High",
+            "aluma": "Secondary fit for resale research on equipment or surplus only when exact models and condition can be matched.",
+            "next": "Use authorized Seller Hub or delegated Team access to collect a bounded 90-day exact-match sample. Label coverage gaps and include marketplace fees, shipping, packaging, returns, and labor. Do not treat asking prices, public snippets, or planning standard costs as proof of actual sales, accounting COGS, or net profit; require approval before buying stock or publishing listings.",
+            "name": "eBay Product Research / sold-price validation workflow",
+            "category": "Marketplace research / assortment validation",
+            "summary": "Seller Hub research tool with up to three years of sales data, actual sold prices including accepted Best Offers, shipping-cost metrics, and sell-through rates for searches within 90 days. More appropriate for demand validation than active asking prices or undated listing sold counters. Official documentation also supports delegated Team access.",
+            "drprepper": "Useful for validating KF Goodies snack multipack demand and feasible delivered prices before committing inventory or fulfillment capacity. Match exact pack count, weight, origin, condition, and date window; compare verified selling prices against backend-owned costs and actual shipping/packaging inputs.",
+            "postUrl": "https://www.ebay.com/help/selling/selling-tools/research?id=4853",
+            "toolUrl": "https://www.ebay.com/help/selling/selling-tools/research?id=4853",
+            "firstSeen": "2026-12-08T06:05:35-08:00",
+            "lastReviewed": "2026-12-08T06:05:35-08:00"
+      },
+      {
+            "priority": "High",
             "aluma": "Could support warmer follow-up where prior context or consent exists; not appropriate for uncontrolled cold blasting.",
             "next": "Run a controlled deliverability/compliance test; define opt-in, unsubscribe, approval, and no-auto-send rules before production use.",
             "name": "Sendblue",
@@ -7182,6 +7195,19 @@
       },
       {
             "priority": "Medium",
+            "aluma": "Potential shared inbox and approved FAQ layer for rental inquiries, with staff review of quotes and availability.",
+            "next": "Pilot with public FAQs and sanitized conversations only. Verify permissions, tenant separation, retention, and resolution billing; measure reopened tickets and customer-confirmed fixes. Require review before external replies and prohibit autonomous refunds, order edits, or unsupported shipment promises. Verify channel availability because the pricing page inconsistently marks some channels as coming soon.",
+            "name": "Featurebase / Fibi AI Agent",
+            "category": "Customer support / knowledge base",
+            "summary": "Shared support inbox, knowledge base, feedback boards, and Fibi AI answering agent. Official pricing lists Growth at $37 per seat monthly or $29 per seat per month billed annually, plus $0.49 per AI resolution. A customer leaving without further questions can count as an assumed resolution, so billed resolutions are not proof an issue was fixed.",
+            "drprepper": "Could organize repetitive DR PREPPER USA onboarding and client-portal questions around approved help articles, with staff handoff for shipment exceptions and billing disputes. Order status and financial facts must remain owned by PrepShip/backend APIs, not generated support answers.",
+            "postUrl": "https://featurebase.app/pricing",
+            "toolUrl": "https://featurebase.app/",
+            "firstSeen": "2026-12-08T06:05:35-08:00",
+            "lastReviewed": "2026-12-08T06:05:35-08:00"
+      },
+      {
+            "priority": "Medium",
             "aluma": "Could adapt approved equipment-rental flyers and project presentation templates into different formats without rebuilding each layout manually.",
             "next": "Pilot one generic 3PL service flyer through an OpenAI-compatible assistant. Verify current MCP setup, permissions, plan limits, pricing and asset rights first. Use only approved copy and public assets, exclude customer information, and require human review of claims, layout and exports before publishing; no automatic posting or ad spend.",
             "name": "Canva MCP — editable marketing design workflow",
@@ -7859,6 +7885,19 @@
             "postUrl": "https://www.producthunt.com/products/opusclip",
             "firstSeen": "2026-11-04T06:03:05-08:00",
             "lastReviewed": "2026-11-04T06:03:05-08:00"
+      },
+      {
+            "priority": "Medium",
+            "aluma": "Potential for short rental-service and project-capability videos using licensed jobsite footage.",
+            "next": "Test one approved product creative in two formats with a fixed credit cap, auto-reload disabled, and no ad-account publishing. Check asset rights, price/claim accuracy, translation quality, and actual production time. If an assistant connector is tested, use the existing OpenAI route and least-privilege permissions rather than introducing another model provider.",
+            "name": "Motn 2.0",
+            "category": "Marketing creative / editable video ads",
+            "summary": "AI video canvas with reusable workflows, editable text and motion, format variants, localization, and an MCP connector advertised for ChatGPT and coding assistants. Official pricing starts at $20 monthly for 2,000 shared credits, with a $10 non-subscription try pack; generation draws credits, so plan price is not a per-finished-ad guarantee.",
+            "drprepper": "Could turn approved KF Goodies product footage or DR PREPPER USA warehouse clips into multiple offer and placement variants without rebuilding every edit. Keep product claims, pricing, and service promises human-approved.",
+            "postUrl": "https://www.motn.ai/pricing",
+            "toolUrl": "https://www.motn.ai/",
+            "firstSeen": "2026-12-08T06:05:35-08:00",
+            "lastReviewed": "2026-12-08T06:05:35-08:00"
       },
       {
             "priority": "Medium",
