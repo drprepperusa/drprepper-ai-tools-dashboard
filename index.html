@@ -267,7 +267,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 8, 2026 · 6:05 AM PST</div>
+      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 9, 2026 · 6:04 AM PST</div>
       <h1>AI tools worth tracking for DR Prepper operations.</h1>
       <p class="subhead">A lightweight dashboard for tools, prompts, courses, repos, and source posts shared in chat — organized by how they could help fulfillment, landing pages, lead gen, client portal work, and internal automation.</p>
 
@@ -276,8 +276,8 @@
           <h2>Status</h2>
           <p>This dashboard is now generated from <code>data/tools.json</code> and refreshed by a scheduled Hermes job. Use this page as the living reference point.</p>
           <div class="status-row">
-            <div class="metric"><div class="num">542</div><div class="label">tracked entries</div></div>
-            <div class="metric"><div class="num">512</div><div class="label">categories</div></div>
+            <div class="metric"><div class="num">544</div><div class="label">tracked entries</div></div>
+            <div class="metric"><div class="num">514</div><div class="label">categories</div></div>
             <div class="metric"><div class="num">209</div><div class="label">high priority now</div></div>
           </div>
         </section>
@@ -7552,6 +7552,19 @@
       },
       {
             "priority": "Medium",
+            "aluma": "Could route rental inquiry forms to a review queue and notify the responsible salesperson, keeping quote and availability decisions human-owned.",
+            "next": "Prototype one sanitized form-to-review-queue workflow using the existing OpenAI route and least-privilege test credentials. Verify duplicate-event idempotency, retries, failure alerts, tenant isolation, and run-cost limits. Require human approval before outbound messages or production writes; do not connect payment, postage, or inventory mutation permissions.",
+            "name": "Whalesync Workflows",
+            "category": "Internal automation / managed workflow execution",
+            "summary": "Beta workflow runner where an MCP-connected assistant builds API automations and Whalesync shows execution steps and run history. Official examples include form-to-CRM intake and team notifications. The product page offers 1,000 free monthly run credits, with one credit per ten seconds of execution; verify paid-plan and model charges before purchase.",
+            "drprepper": "Potential managed runner for DR PREPPER USA quote-request intake, missing-field flags, and internal handoffs instead of orphaned chat-generated scripts. It should translate and delegate to canonical CRM/PrepShip APIs rather than become another pricing, inventory, shipping, or billing authority.",
+            "postUrl": "https://www.whalesync.com/workflows",
+            "toolUrl": "https://www.whalesync.com/workflows",
+            "firstSeen": "2026-12-09T06:04:35-08:00",
+            "lastReviewed": "2026-12-09T06:04:35-08:00"
+      },
+      {
+            "priority": "Medium",
             "aluma": "Could prepare reviewable supplier-invoice data and flag inconsistent line totals without posting costs automatically.",
             "next": "Confirm feature pricing, model/provider compatibility, retention, and support enablement before a redacted-document pilot. Compare normal, light, and deep results against manually verified fields and deterministic arithmetic. Keep financial posting and inventory changes human-approved; AI agreement is not independent proof.",
             "name": "Veryfi Thinking Mode — reviewed invoice extraction",
@@ -8263,6 +8276,19 @@
             ],
             "firstSeen": "2026-11-11T06:04:17-08:00",
             "lastReviewed": "2026-11-11T06:04:17-08:00"
+      },
+      {
+            "priority": "Medium",
+            "aluma": "Possible rental-inquiry call assistance for capturing requirements and follow-up owners, without making availability or quote commitments.",
+            "next": "Pilot on an internal mock call with recording consent and sanitized data. Verify retention, access scopes, source attribution, and the actual approval controls before connecting calendars or CRM. Keep recap emails and CRM writes in draft/review mode; prohibit automatic customer promises, pricing, or order changes.",
+            "name": "Mina 2.0",
+            "category": "Sales meetings / follow-up assistance",
+            "summary": "Meeting assistant advertised to answer questions during calls, retain meeting context, and prepare follow-ups and CRM updates. Official pricing lists Pro at $20 monthly with 2,000 credits; Enterprise includes pre-brief, coaching, and team workspace at custom pricing. Vendor security and approval claims require validation before use with customer data.",
+            "drprepper": "Could help DR PREPPER USA sales staff capture pallet counts, fulfillment requirements, promised documents, and next-step owners during prospect calls. Shipment facts, pricing, and service commitments must come from approved backend records or staff, not inferred meeting answers.",
+            "postUrl": "https://getmina.ai/pricing",
+            "toolUrl": "https://getmina.ai/",
+            "firstSeen": "2026-12-09T06:04:35-08:00",
+            "lastReviewed": "2026-12-09T06:04:35-08:00"
       },
       {
             "priority": "Medium",
