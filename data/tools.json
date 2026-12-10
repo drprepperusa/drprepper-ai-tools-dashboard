@@ -7535,6 +7535,19 @@
   },
   {
     "priority": "Watch",
+    "aluma": "Could prepare contractor follow-up drafts and summarize rental-sales handoffs without sending messages automatically.",
+    "next": "Evaluate with synthetic inputs and read-only access first. Confirm privacy, tenant isolation, model routing, and an enforceable spend cap before a pilot; require OpenAI-only routing if adopted. Do not grant send, CRM-write, billing, postage, or production-change permissions without explicit approval.",
+    "name": "Viktor — connected-tool AI coworker",
+    "category": "Internal automation / sales operations",
+    "summary": "AI coworker accessed through Slack, Microsoft Teams, and email, with connected-tool workflows and workspace-shared usage credits. The official pricing page lists starter credits and multiple paid credit tiers; confirm the selected tier and spend cap rather than relying on a single displayed price.",
+    "drprepper": "Possible alternative for preparing sales-thread summaries, follow-up drafts, and internal handoff reports. Compare against existing Hermes workflows before introducing another automation owner; authoritative order, billing, and inventory rules must stay in the canonical backend.",
+    "toolUrl": "https://viktor.com/pricing",
+    "postUrl": "https://viktor.com/pricing",
+    "firstSeen": "2026-12-10T06:01:45-08:00",
+    "lastReviewed": "2026-12-10T06:01:45-08:00"
+  },
+  {
+    "priority": "Watch",
     "aluma": "Could assemble public contractor and project research for human-reviewed prospect lists without sending outreach.",
     "next": "Use the free trial with public research only. Verify permissions, retention, memory isolation, model-provider compatibility, and credit costs before connecting apps. Require approval for outreach or production writes; do not copy customer records into shared memory.",
     "name": "Backdrop — AI coworkers for recurring operations",
@@ -8945,6 +8958,19 @@
     ],
     "firstSeen": "2026-11-27T06:01:48-08:00",
     "lastReviewed": "2026-11-27T06:01:48-08:00"
+  },
+  {
+    "priority": "Medium",
+    "aluma": "Potential second check on public contractor research and project claims before outreach.",
+    "next": "Trial on public or fictional research only, compare flags against original sources, and retain human review before publishing. Verify privacy and retention terms before sharing any internal material; do not connect customer records.",
+    "name": "Lenz — AI draft fact and citation checks",
+    "category": "Research verification / content quality",
+    "summary": "Checks facts, figures, and citations in drafts against sources through ChatGPT and Claude integrations. Reports evidence for flagged statements; it does not verify opinions or predictions. The official page lists 60 free checks per month plus starter checks.",
+    "drprepper": "Could provide a second evidence check on public prospect research, carrier-policy summaries, and sales newsletters before staff publish or send them. It is not an authority for client inventory, billing, or shipping decisions.",
+    "toolUrl": "https://lenz.io/integrations/claude-chatgpt",
+    "postUrl": "https://lenz.io/integrations/claude-chatgpt",
+    "firstSeen": "2026-12-10T06:01:45-08:00",
+    "lastReviewed": "2026-12-10T06:01:45-08:00"
   },
   {
     "priority": "High",
