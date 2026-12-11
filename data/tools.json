@@ -9024,6 +9024,25 @@
   },
   {
     "priority": "Medium",
+    "aluma": "Potential attribution view for contractor rental inquiries originating from AI search, provided the website has meaningful conversion events.",
+    "next": "Verify Business Hub access and GA4 event quality first. Evaluate reporting with approved least-privilege analytics connections; compare qualified quote requests and purchases against baseline. Keep content publishing, outreach, and site changes human-approved, and do not treat aggregate funnel counts as person-level attribution or guaranteed sales.",
+    "name": "Writesonic AI Search Console",
+    "category": "SEO / AI search attribution",
+    "summary": "Combines tracked AI visibility with ChatGPT Business Hub mentions/clicks and GA4 visits/conversion events. The official launch article describes aggregate reporting, not individual user journeys. Included in Writesonic plans; Starter is listed at $79/month billed annually with a seven-day trial.",
+    "drprepper": "Could help measure whether DR PREPPER USA 3PL content or KF Goodies discovery pages generate qualified inquiries or purchases rather than just AI mentions.",
+    "toolUrl": "https://writesonic.com/",
+    "postUrl": "https://writesonic.com/blog/introducing-ai-search-console",
+    "extraLinks": [
+      {
+        "label": "Official pricing",
+        "url": "https://writesonic.com/pricing"
+      }
+    ],
+    "firstSeen": "2026-12-11T06:02:04-08:00",
+    "lastReviewed": "2026-12-11T06:02:04-08:00"
+  },
+  {
+    "priority": "Medium",
     "aluma": "Could compare cited sources for local formwork and shoring-rental searches before deciding which contractor-facing pages need improvement.",
     "next": "Pilot five buyer questions in research-only mode; review the returned citations manually. Do not connect a mailbox or grant publishing access; require approval for paid actions, outreach and website changes, and verify permission scope before adding its MCP connection.",
     "name": "RankSpot",
@@ -9488,6 +9507,19 @@
     ],
     "firstSeen": "2026-11-21T06:01:38-08:00",
     "lastReviewed": "2026-11-21T06:01:38-08:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Potential reminder and meeting-prep support for contractor outreach and rental-quote follow-ups.",
+    "next": "Test one non-sensitive workflow with minimum connector permissions after privacy review. Disable automatic upgrades, set a trial cancellation reminder, and require human approval before messages, calendar changes, or business commitments. Compare recovered follow-ups against the existing task queue before adopting.",
+    "name": "Bond",
+    "category": "Task management / commitment tracking",
+    "summary": "Connected-work assistant with a self-updating to-do list, reminders, meeting prep, and follow-up drafts. Official pricing lists $49/month for 20,000 shared credits, a 14-day card-required trial, and automatic tier upgrades unless disabled.",
+    "drprepper": "Evaluate as a review queue for unanswered supplier emails, sales follow-ups, and internal commitments; it must not become the authority for delivery dates, customer promises, or order status.",
+    "toolUrl": "https://www.bondapp.io/",
+    "postUrl": "https://www.bondapp.io/pricing/",
+    "firstSeen": "2026-12-11T06:02:04-08:00",
+    "lastReviewed": "2026-12-11T06:02:04-08:00"
   },
   {
     "priority": "High",
