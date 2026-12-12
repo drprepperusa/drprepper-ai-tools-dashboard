@@ -8649,6 +8649,19 @@
     "lastReviewed": "2026-06-17T06:03:58-07:00"
   },
   {
+    "priority": "Watch",
+    "aluma": "Reference pattern for preparing contractor-call context and draft follow-ups from explicitly permitted sources.",
+    "next": "Watch product and permission controls only; keep production agent routing on approved OpenAI models. Before any separately approved evaluation, verify connector privacy, retention, read-only scope and action logs with non-sensitive data. Require human approval before messages, calendar changes, payments, deletions or operational writes; do not connect customer inboxes by default.",
+    "name": "Claude Duet",
+    "category": "Proactive work assistants / connector governance",
+    "summary": "Anthropic's December 10 announcement describes a standalone proactive work assistant that reads connected tools, prepares morning briefs and drafts, and runs tasks in a cloud browser. Announced availability covers 150+ countries on Pro, Max, Ultra and Team with shared plan usage limits; regional exclusions apply.",
+    "drprepper": "Competitive reference for source-linked morning briefs, meeting preparation and neglected-follow-up detection. Useful design patterns for existing OpenAI-based internal automation, not a replacement authority for PrepShip shipment, inventory or billing state.",
+    "toolUrl": "https://claude.ai/duet",
+    "postUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
+    "firstSeen": "2026-12-12T06:02:10-08:00",
+    "lastReviewed": "2026-12-12T06:02:10-08:00"
+  },
+  {
     "priority": "Medium",
     "aluma": "Could turn generic equipment dispatch, return and inspection notes into reviewable process diagrams for staff training.",
     "next": "Test a generic receiving workflow including shortage, damage and over-delivery branches. Have the warehouse lead validate every decision and arrow. Verify private visibility, retention and plan limits before uploading internal material; exclude customer data, credentials and private system details.",
@@ -9442,6 +9455,19 @@
     "toolUrl": "https://www.getlinkintel.com/",
     "firstSeen": "2026-10-25T06:01:45-07:00",
     "lastReviewed": "2026-10-25T06:01:45-07:00"
+  },
+  {
+    "priority": "Medium",
+    "aluma": "Could organize approved project updates and rental-service posts without mixing Aluma content with other brands.",
+    "next": "Pilot draft-only content for one brand using ChatGPT or existing approved assets. Review account permissions and all copy before connecting publishing; compare Free versus Team approval roles, verify actual per-network delivery, and do not enable unattended publishing or buy a subscription without approval.",
+    "name": "Tickabee",
+    "category": "Social publishing / approval workflows",
+    "summary": "Social content drafting, review, scheduling and publishing with approval before scheduling and per-destination delivery results. Free includes three social accounts and 100 publications per month without X publishing; Creator is $19/month and Team is $39/month. AI subscriptions are separate.",
+    "drprepper": "Potential shared content calendar for DR PREPPER USA LinkedIn outreach and KF Goodies social campaigns, with separate brand workspaces on suitable plans. Keep prices, availability and fulfillment promises human-approved rather than generated from assumptions.",
+    "toolUrl": "https://tickabee.com/",
+    "postUrl": "https://tickabee.com/pricing",
+    "firstSeen": "2026-12-12T06:02:10-08:00",
+    "lastReviewed": "2026-12-12T06:02:10-08:00"
   },
   {
     "priority": "Medium",
