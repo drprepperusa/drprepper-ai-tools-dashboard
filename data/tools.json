@@ -7792,6 +7792,25 @@
     "lastReviewed": "2026-06-16T06:05:41-07:00"
   },
   {
+    "priority": "Medium",
+    "aluma": "Could gather public contractor and project prospect datasets, subject to source permissions and manual qualification.",
+    "next": "Trial one small public-business dataset; measure accuracy, duplicates, source traceability, and credits per qualified row. Verify terms, data retention, and approved OpenAI-only model routing before use; do not upload customer records, connect production credentials, auto-import leads, or send outreach.",
+    "name": "Tabifai",
+    "category": "Lead research / reviewable web datasets",
+    "summary": "Describe a dataset and the service builds scrapers, enriches rows, and presents approval and duplicate-review controls. The vendor advertises scheduled scraper repair and exports to Sheets, databases, CSV, webhooks, and MCP; these capabilities have not been independently trialed. Listed trial: 1,000 credits and 30 rows; Pro: $49/month with usage credits.",
+    "drprepper": "Potential research intake for DR PREPPER USA 3PL prospects or KF Goodies competitor pricing, with approved rows exported for review rather than automatically creating CRM records or sending outreach.",
+    "postUrl": "https://tabifai.com/",
+    "toolUrl": "https://tabifai.com/",
+    "extraLinks": [
+      {
+        "label": "Discovery: December 12 Product Hunt leaderboard",
+        "url": "https://www.producthunt.com/leaderboard/daily/2026/12/12"
+      }
+    ],
+    "firstSeen": "2026-12-13T06:01:44-08:00",
+    "lastReviewed": "2026-12-13T06:01:44-08:00"
+  },
+  {
     "priority": "Lead",
     "aluma": "No direct fit; keep it as a DR Prepper/KF Goodies-style lead-source example.",
     "next": "Verify the distributor/importer footprint and active U.S. channel mix, then test a small outreach list around retail-prep and multichannel inventory control.",
@@ -8473,6 +8492,19 @@
     "postUrl": "https://www.sent.dm/en/pricing",
     "firstSeen": "2026-06-16T06:05:41-07:00",
     "lastReviewed": "2026-06-16T06:05:41-07:00"
+  },
+  {
+    "priority": "Medium",
+    "aluma": "Could let staff review portable equipment or project-dashboard prototypes offline without exposing a local development server.",
+    "next": "Open a sanitized self-contained demo from Files, enable JavaScript only for trusted content, and disable network access for offline review. Verify save/export behavior on the actual phone and keep simulated receipts clearly separate from backend inventory, PO, and accounting truth. Do not embed private customer data or credentials in shareable HTML.",
+    "name": "Sitecase — offline HTML viewer for iPhone/iPad",
+    "category": "Mobile dashboards / offline prototype review",
+    "summary": "iOS/iPadOS viewer for local HTML with CSS and JavaScript, imported from Files or the Share sheet. Includes per-file network and JavaScript controls; multi-file projects and other features require Pro. The App Store lists a $4.99 Pro purchase and developer-declared no data collection; that privacy declaration is not an independent audit.",
+    "drprepper": "Useful for reviewing self-contained receiving worksheets, dashboard mockups, and interactive operational demos on an iPhone when the standard attachment preview cannot run JavaScript. Viewing a local demo does not perform or prove production receiving.",
+    "postUrl": "https://apps.apple.com/us/app/html-viewer-sitecase/id6762896369",
+    "toolUrl": "https://apps.apple.com/us/app/html-viewer-sitecase/id6762896369",
+    "firstSeen": "2026-12-13T06:01:44-08:00",
+    "lastReviewed": "2026-12-13T06:01:44-08:00"
   },
   {
     "name": "Higgsfield AI MCP",
@@ -9514,6 +9546,19 @@
     ],
     "firstSeen": "2026-08-20T04:02:23-07:00",
     "lastReviewed": "2026-08-20T06:08:27-07:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Possible support for multilingual contractor or equipment-vendor calls after consent and language-quality checks.",
+    "next": "Test a non-sensitive call with consenting participants and verify the relevant destination and language. Confirm quantities, units, prices, and dates in writing with a human before operational changes. Check privacy, translation processing, and consent requirements; do not rely on it for emergencies or certified interpretation, or assume proposed business APIs are available.",
+    "name": "Echoes — live translated phone calls",
+    "category": "Supplier communication / live translation",
+    "summary": "Live two-way translation for calls to supported mobile and landline numbers; the recipient needs no app. Official pricing lists five free minutes, then $5 for 15 translated minutes without a subscription. Business and embedded plans are explicitly proposals, not generally available integrations.",
+    "drprepper": "Potential aid for multilingual supplier and logistics conversations. Translation is communication assistance, not authority for PO quantities, costs, delivery promises, or contractual terms.",
+    "postUrl": "https://callechoes.com/pricing",
+    "toolUrl": "https://callechoes.com/",
+    "firstSeen": "2026-12-13T06:01:44-08:00",
+    "lastReviewed": "2026-12-13T06:01:44-08:00"
   },
   {
     "priority": "Watch",
