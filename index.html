@@ -267,7 +267,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 13, 2026 · 6:01 AM PST</div>
+      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 14, 2026 · 6:01 AM PST</div>
       <h1>AI tools worth tracking for DR Prepper operations.</h1>
       <p class="subhead">A lightweight dashboard for tools, prompts, courses, repos, and source posts shared in chat — organized by how they could help fulfillment, landing pages, lead gen, client portal work, and internal automation.</p>
 
@@ -276,8 +276,8 @@
           <h2>Status</h2>
           <p>This dashboard is now generated from <code>data/tools.json</code> and refreshed by a scheduled Hermes job. Use this page as the living reference point.</p>
           <div class="status-row">
-            <div class="metric"><div class="num">553</div><div class="label">tracked entries</div></div>
-            <div class="metric"><div class="num">523</div><div class="label">categories</div></div>
+            <div class="metric"><div class="num">555</div><div class="label">tracked entries</div></div>
+            <div class="metric"><div class="num">525</div><div class="label">categories</div></div>
             <div class="metric"><div class="num">209</div><div class="label">high priority now</div></div>
           </div>
         </section>
@@ -10263,6 +10263,19 @@
       },
       {
             "priority": "Watch",
+            "aluma": "Could collect rental inquiry and project follow-up threads into reviewable next steps without auto-contacting prospects.",
+            "next": "Review mailbox permissions, data retention, processors, and deletion controls before connecting any account. Pilot only a non-sensitive test mailbox; verify due dates and recipients, and require explicit human approval before every email send or calendar change. Keep operational updates in the canonical backend.",
+            "name": "Weaver",
+            "category": "Email / calendar follow-up automation",
+            "summary": "Email and calendar assistant for Gmail/Google Workspace and Outlook/Microsoft 365. Groups related messages into ongoing matters, extracts next steps, and drafts replies. The vendor states that sending email and changing calendars require approval. Web beta offers free signup; paid pricing was not listed on the verified homepage.",
+            "drprepper": "Potential review queue for supplier quotes, freight correspondence, and sales follow-ups spread across long email threads. Treat extracted actions as suggestions, not authoritative order, pricing, or payment records.",
+            "toolUrl": "https://weaver.app/",
+            "postUrl": "https://weaver.app/",
+            "firstSeen": "2026-12-14T06:01:38-08:00",
+            "lastReviewed": "2026-12-14T06:01:38-08:00"
+      },
+      {
+            "priority": "Watch",
             "aluma": "Possible quote-inquiry triage and draft-only follow-up assistance for a narrowly scoped test mailbox.",
             "next": "Verify beta access, pricing, OAuth scopes, retention and revocation before connecting anything. Use a non-sensitive test mailbox; explicitly deny sending, forwarding and deleting. Exercise forbidden-read and send-denial tests and inspect audit logs. Keep every outbound message human-reviewed; do not connect the main business inbox yet.",
             "name": "Clam AI",
@@ -10386,6 +10399,25 @@
             ],
             "firstSeen": "2026-07-31T06:12:26-07:00",
             "lastReviewed": "2026-07-31T06:12:26-07:00"
+      },
+      {
+            "priority": "Watch",
+            "aluma": "Could summarize redacted rental proposals or identify missing fields in supplier paperwork for staff review.",
+            "next": "Test one redacted supplier quote and check every extracted field against the original, marking missing values rather than guessing. Review screen/file permissions and model data handling before use; if connecting AI, use approved OpenAI access only, not OpenRouter. Keep email sending, payments, passwords, and production order/inventory writes outside the pilot.",
+            "name": "Nico",
+            "category": "Mac desktop / document assistance",
+            "summary": "Screen-aware Mac assistant that accepts files and can help turn PDFs into spreadsheets or explain on-screen documents. Requires Apple silicon and macOS 15.4+. Official pricing lists a seven-day no-card Plus trial, then $25/month; BYOK requires no Nico subscription but uses the connected AI account or API allowance. Model processing is not entirely local.",
+            "drprepper": "Bounded candidate for extracting SKU, case pack, price, minimum order, and lead time from redacted supplier quotes, or explaining unfamiliar dashboard screens. Outputs are drafts, not purchasing or inventory authority.",
+            "toolUrl": "https://nico.app/",
+            "postUrl": "https://www.producthunt.com/leaderboard/daily/2026/12/11",
+            "extraLinks": [
+                  {
+                        "label": "Official pricing",
+                        "url": "https://nico.app/pricing/"
+                  }
+            ],
+            "firstSeen": "2026-12-14T06:01:38-08:00",
+            "lastReviewed": "2026-12-14T06:01:38-08:00"
       },
       {
             "priority": "Watch",

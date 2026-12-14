@@ -7167,6 +7167,19 @@
     "lastReviewed": "2026-10-21T06:01:46-07:00"
   },
   {
+    "priority": "Watch",
+    "aluma": "Could collect rental inquiry and project follow-up threads into reviewable next steps without auto-contacting prospects.",
+    "next": "Review mailbox permissions, data retention, processors, and deletion controls before connecting any account. Pilot only a non-sensitive test mailbox; verify due dates and recipients, and require explicit human approval before every email send or calendar change. Keep operational updates in the canonical backend.",
+    "name": "Weaver",
+    "category": "Email / calendar follow-up automation",
+    "summary": "Email and calendar assistant for Gmail/Google Workspace and Outlook/Microsoft 365. Groups related messages into ongoing matters, extracts next steps, and drafts replies. The vendor states that sending email and changing calendars require approval. Web beta offers free signup; paid pricing was not listed on the verified homepage.",
+    "drprepper": "Potential review queue for supplier quotes, freight correspondence, and sales follow-ups spread across long email threads. Treat extracted actions as suggestions, not authoritative order, pricing, or payment records.",
+    "toolUrl": "https://weaver.app/",
+    "postUrl": "https://weaver.app/",
+    "firstSeen": "2026-12-14T06:01:38-08:00",
+    "lastReviewed": "2026-12-14T06:01:38-08:00"
+  },
+  {
     "priority": "High",
     "aluma": "Useful if Aluma has old project, contractor, bid, or vendor correspondence trapped in PST/OST archives; use it only for lookup/export into the proper source-of-truth system, not as a new records database.",
     "next": "Pilot with one non-sensitive archive first. Confirm local-only behavior, export formats, search quality, attachment handling, and retention before opening customer/vendor mail archives; do not upload private mail to third-party converters.",
@@ -8254,6 +8267,25 @@
     ],
     "firstSeen": "2026-07-03T06:03:56-07:00",
     "lastReviewed": "2026-07-03T06:03:56-07:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Could summarize redacted rental proposals or identify missing fields in supplier paperwork for staff review.",
+    "next": "Test one redacted supplier quote and check every extracted field against the original, marking missing values rather than guessing. Review screen/file permissions and model data handling before use; if connecting AI, use approved OpenAI access only, not OpenRouter. Keep email sending, payments, passwords, and production order/inventory writes outside the pilot.",
+    "name": "Nico",
+    "category": "Mac desktop / document assistance",
+    "summary": "Screen-aware Mac assistant that accepts files and can help turn PDFs into spreadsheets or explain on-screen documents. Requires Apple silicon and macOS 15.4+. Official pricing lists a seven-day no-card Plus trial, then $25/month; BYOK requires no Nico subscription but uses the connected AI account or API allowance. Model processing is not entirely local.",
+    "drprepper": "Bounded candidate for extracting SKU, case pack, price, minimum order, and lead time from redacted supplier quotes, or explaining unfamiliar dashboard screens. Outputs are drafts, not purchasing or inventory authority.",
+    "toolUrl": "https://nico.app/",
+    "postUrl": "https://www.producthunt.com/leaderboard/daily/2026/12/11",
+    "extraLinks": [
+      {
+        "label": "Official pricing",
+        "url": "https://nico.app/pricing/"
+      }
+    ],
+    "firstSeen": "2026-12-14T06:01:38-08:00",
+    "lastReviewed": "2026-12-14T06:01:38-08:00"
   },
   {
     "priority": "High",
