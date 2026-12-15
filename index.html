@@ -267,7 +267,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 14, 2026 · 6:01 AM PST</div>
+      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 15, 2026 · 6:03 AM PST</div>
       <h1>AI tools worth tracking for DR Prepper operations.</h1>
       <p class="subhead">A lightweight dashboard for tools, prompts, courses, repos, and source posts shared in chat — organized by how they could help fulfillment, landing pages, lead gen, client portal work, and internal automation.</p>
 
@@ -276,8 +276,8 @@
           <h2>Status</h2>
           <p>This dashboard is now generated from <code>data/tools.json</code> and refreshed by a scheduled Hermes job. Use this page as the living reference point.</p>
           <div class="status-row">
-            <div class="metric"><div class="num">555</div><div class="label">tracked entries</div></div>
-            <div class="metric"><div class="num">525</div><div class="label">categories</div></div>
+            <div class="metric"><div class="num">557</div><div class="label">tracked entries</div></div>
+            <div class="metric"><div class="num">527</div><div class="label">categories</div></div>
             <div class="metric"><div class="num">209</div><div class="label">high priority now</div></div>
           </div>
         </section>
@@ -9812,6 +9812,25 @@
       },
       {
             "priority": "Watch",
+            "aluma": "Could compare rental-service ad layouts using approved public project images and human-reviewed claims.",
+            "next": "Verify the official MCP connection, permissions, privacy, and current BRL pricing first; do not assume a free promotion. Test three variants of one public 3PL ad, measure review time and usable output, and keep human approval before publishing. Do not connect ad accounts, launch campaigns, or upload customer assets.",
+            "name": "Unite MCP",
+            "category": "Ad creative / AI-assisted review",
+            "summary": "Product Hunt-discovered creative generation and evaluation workflow advertised for ChatGPT/Claude. The official Unite site and pricing page are reachable and describe creative analysis; direct Product Hunt access returned 403, so verify MCP onboarding and current offer terms before trialing.",
+            "drprepper": "Could generate and compare public DR PREPPER USA 3PL ad variants aimed at DTC brands, using attention/creative feedback as a review aid rather than proof of conversion or revenue.",
+            "toolUrl": "https://myunite.ai/",
+            "postUrl": "https://www.producthunt.com/products/unite-mcp",
+            "extraLinks": [
+                  {
+                        "label": "Official pricing",
+                        "url": "https://myunite.ai/pricing"
+                  }
+            ],
+            "firstSeen": "2026-12-15T06:03:34-08:00",
+            "lastReviewed": "2026-12-15T06:03:34-08:00"
+      },
+      {
+            "priority": "Watch",
             "aluma": "Could become useful for paid lead-gen campaigns if it supports read-only reporting and clear human approval before budget or creative changes.",
             "next": "Verification needed: find the official Google Ads/Google Ad Manager launch page and pricing/access details before connecting any ad account; start read-only only.",
             "name": "Ask Ad Manager by Google Ads",
@@ -9848,6 +9867,19 @@
             "toolUrl": "https://agentgrid.io/",
             "firstSeen": "2026-11-15T06:02:27-08:00",
             "lastReviewed": "2026-11-15T06:02:27-08:00"
+      },
+      {
+            "priority": "Watch",
+            "aluma": "Potential sandbox for testing research-tool registrations and inbound notifications without exposing supplier or contractor mailboxes.",
+            "next": "Pilot one disposable inbox using synthetic messages only. Verify retention, deletion, key storage, account ownership, and webhook security; require human approval for registrations and any outbound email. Do not upload customer mail or use it for account recovery on production systems.",
+            "name": "Postmote",
+            "category": "Agent email / isolated automation inboxes",
+            "summary": "Agent-owned email inbox service with CLI, API, and remote MCP access. Official documentation lists receive-only free inboxes and a paid plan with sending and webhooks; account claiming and retention limits require review before adoption.",
+            "drprepper": "Could isolate synthetic vendor-signup and internal automation tests from staff mailboxes, making inbound verification and test notifications easier to inspect without granting access to customer correspondence.",
+            "toolUrl": "https://postmote.com/",
+            "postUrl": "https://postmote.com/",
+            "firstSeen": "2026-12-15T06:03:34-08:00",
+            "lastReviewed": "2026-12-15T06:03:34-08:00"
       },
       {
             "priority": "Watch",

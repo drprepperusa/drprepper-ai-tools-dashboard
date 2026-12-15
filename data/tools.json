@@ -5126,6 +5126,25 @@
     "lastReviewed": "2026-11-11T06:04:17-08:00"
   },
   {
+    "priority": "Watch",
+    "aluma": "Could compare rental-service ad layouts using approved public project images and human-reviewed claims.",
+    "next": "Verify the official MCP connection, permissions, privacy, and current BRL pricing first; do not assume a free promotion. Test three variants of one public 3PL ad, measure review time and usable output, and keep human approval before publishing. Do not connect ad accounts, launch campaigns, or upload customer assets.",
+    "name": "Unite MCP",
+    "category": "Ad creative / AI-assisted review",
+    "summary": "Product Hunt-discovered creative generation and evaluation workflow advertised for ChatGPT/Claude. The official Unite site and pricing page are reachable and describe creative analysis; direct Product Hunt access returned 403, so verify MCP onboarding and current offer terms before trialing.",
+    "drprepper": "Could generate and compare public DR PREPPER USA 3PL ad variants aimed at DTC brands, using attention/creative feedback as a review aid rather than proof of conversion or revenue.",
+    "toolUrl": "https://myunite.ai/",
+    "postUrl": "https://www.producthunt.com/products/unite-mcp",
+    "extraLinks": [
+      {
+        "label": "Official pricing",
+        "url": "https://myunite.ai/pricing"
+      }
+    ],
+    "firstSeen": "2026-12-15T06:03:34-08:00",
+    "lastReviewed": "2026-12-15T06:03:34-08:00"
+  },
+  {
     "priority": "High",
     "aluma": "Secondary fit for Aluma outreach ads or rental landing-page copy if paid campaigns expand; treat it as a creative-risk screen, not a replacement for local-market judgment.",
     "next": "Test with a small batch of non-sensitive historical ad headlines/descriptions. Compare verdicts against actual CTR/CVR or operator judgment before wiring it into any live ad workflow.",
@@ -5321,6 +5340,19 @@
     ],
     "firstSeen": "2026-07-27T06:13:42-07:00",
     "lastReviewed": "2026-07-27T06:13:42-07:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Potential sandbox for testing research-tool registrations and inbound notifications without exposing supplier or contractor mailboxes.",
+    "next": "Pilot one disposable inbox using synthetic messages only. Verify retention, deletion, key storage, account ownership, and webhook security; require human approval for registrations and any outbound email. Do not upload customer mail or use it for account recovery on production systems.",
+    "name": "Postmote",
+    "category": "Agent email / isolated automation inboxes",
+    "summary": "Agent-owned email inbox service with CLI, API, and remote MCP access. Official documentation lists receive-only free inboxes and a paid plan with sending and webhooks; account claiming and retention limits require review before adoption.",
+    "drprepper": "Could isolate synthetic vendor-signup and internal automation tests from staff mailboxes, making inbound verification and test notifications easier to inspect without granting access to customer correspondence.",
+    "toolUrl": "https://postmote.com/",
+    "postUrl": "https://postmote.com/",
+    "firstSeen": "2026-12-15T06:03:34-08:00",
+    "lastReviewed": "2026-12-15T06:03:34-08:00"
   },
   {
     "priority": "High",
