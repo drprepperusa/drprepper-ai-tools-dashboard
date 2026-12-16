@@ -2850,12 +2850,12 @@
   },
   {
     "priority": "Medium",
-    "aluma": "Could help capture jobsite-call notes, estimator observations, or follow-up drafts, but only after checking privacy controls and where recordings/transcripts are stored.",
-    "next": "Trial with non-sensitive notes first; keep human review before sending customer/vendor messages and confirm pricing/privacy before using it for real customer details.",
-    "name": "Willow Frontier Pro",
+    "aluma": "Could capture estimator and jobsite handoffs after recording consent and privacy/retention review, with human verification of actions and deadlines.",
+    "next": "Run a five-minute mock handoff with dummy details first. Verify recording consent, processing location, retention/deletion, and plan-specific privacy controls before real calls; keep human review before outbound messages or operational updates. Do not treat notes as inventory, pricing, or fulfillment authority.",
+    "name": "Willow Frontier Pro / Notetaker",
     "category": "AI dictation / operator notes",
-    "summary": "AI dictation app for turning spoken notes into emails, documents, chat replies, and longer drafts across desktop and mobile workflows.",
-    "drprepper": "Useful for fast capture of supplier notes, customer-reply drafts, wholesale follow-up, and internal SOP observations when typing would slow the operator down.",
+    "summary": "AI dictation and writing app now also offering meeting notes without a bot joining the call. Official pricing lists limited meeting notes on Free and unlimited meeting notes on Pro, at $15/user monthly or $12/user/month billed annually. Bot-free does not establish local-only processing or recording consent.",
+    "drprepper": "Useful for supplier-call notes, customer-reply drafts, warehouse handoffs, and SOP observations. Evaluate whether notes preserve shortages, assigned owners, and deadlines without inventing commitments; approved systems remain operational truth.",
     "toolUrl": "https://willowvoice.com",
     "postUrl": "https://www.producthunt.com/products/willow-voice",
     "extraLinks": [
@@ -2865,7 +2865,7 @@
       }
     ],
     "firstSeen": "2026-07-08T06:07:06-07:00",
-    "lastReviewed": "2026-07-08T06:07:06-07:00"
+    "lastReviewed": "2026-12-16T06:02:46-08:00"
   },
   {
     "priority": "High",
@@ -5050,6 +5050,19 @@
     ],
     "firstSeen": "2026-08-11T06:04:38-07:00",
     "lastReviewed": "2026-08-11T06:04:38-07:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Could shorten rental-inquiry and estimator follow-up drafting while keeping operators responsible for terms and availability.",
+    "next": "Verification-only watch: inspect accessibility/screen-context permissions and app blocklists before any trial. Local-model use requires explicit approval under current model policy; do not install or activate by default. If approved, test dummy drafts, exclude sensitive apps, and review every outbound commitment.",
+    "name": "Tabbit",
+    "category": "AI writing / Mac autocomplete",
+    "summary": "Free, MIT-licensed Mac autocomplete and rewriting app. The developer says inference and learned vocabulary remain on-device; requires Apple silicon and macOS 14 or later. Surfaced in the December 16 assistant AI briefing; official site verified.",
+    "drprepper": "Potential typing aid for supplier emails, wholesale follow-up drafts, and internal SOP notes. Suggestions are drafts, not authority for prices, stock, shipment promises, or customer commitments.",
+    "toolUrl": "https://tabbit.alexplatret.com/",
+    "postUrl": "https://github.com/platret/tabbit",
+    "firstSeen": "2026-12-16T06:02:46-08:00",
+    "lastReviewed": "2026-12-16T06:02:46-08:00"
   },
   {
     "priority": "Medium",
