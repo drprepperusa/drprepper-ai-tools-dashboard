@@ -4559,30 +4559,26 @@
   },
   {
     "priority": "High",
-    "aluma": "Useful for Aluma proposal/process explainers, onboarding subcontractors, and documenting recurring estimating or field workflows, provided all project/customer details are reviewed before publishing.",
-    "next": "Pilot with one non-sensitive PrepShip or PO workflow screen recording. Verify export quality, captions, redaction, editable source files, permissions, and pricing before uploading sensitive customer, order, or employee content.",
-    "name": "Clueso MCP",
+    "aluma": "Useful for rental-process explainers and estimator onboarding after project details, instructions, and publication permissions are reviewed.",
+    "next": "Use the free tier for a 60-second dummy portal walkthrough and accompanying guide. Check every button name, exception step, caption, and instruction against the current approved workflow. Verify privacy, retention/deletion, export quality, watermark limits, and plan-specific redaction before real recordings; redact sensitive content before upload and require review before publishing. Use only approved model integrations.",
+    "name": "Clueso AI / MCP",
     "category": "AI video / SOP and training automation",
-    "summary": "MCP-enabled video workflow from Clueso that lets Claude, ChatGPT, Gemini, Cursor, Codex-style agents, or other MCP clients create and edit product videos, SOPs, tutorials, support explainers, sales recaps, translations, and onboarding content from recordings, tickets, releases, transcripts, and prompts while leaving outputs editable.",
-    "drprepper": "Strong fit for DR Prepper, PrepShip, DJR, and warehouse operations because repeated screen walkthroughs and exception-handling explanations can become reusable training videos and help articles instead of one-off Discord replies.",
-    "toolUrl": "https://www.clueso.io/mcp?ref=producthunt",
+    "summary": "Turns screen recordings and documents into videos and step-by-step guides, with chat-based editing and MCP access. Official pricing verified December 17 lists a free tier with 10 export minutes and 10 article exports per month, plus 1,000 one-time AI credits; free video exports are watermarked. Existing Clueso MCP entry refreshed rather than duplicated.",
+    "drprepper": "Create reusable PrepShip/client-portal walkthroughs and warehouse SOP drafts from mock recordings. Guides remain training aids: backend systems and approved procedures own inventory, billing, shipment state, and customer commitments.",
+    "toolUrl": "https://www.clueso.io/",
     "postUrl": "https://www.producthunt.com/products/clueso",
     "extraLinks": [
       {
-        "label": "Product Hunt redirect/source",
-        "url": "https://www.producthunt.com/r/p/1252189?app_id=339"
+        "label": "MCP integration",
+        "url": "https://www.clueso.io/mcp"
       },
       {
         "label": "Pricing",
-        "url": "https://clueso.io/pricing"
-      },
-      {
-        "label": "Daily AI Intel source session",
-        "url": "@session:default/cron_5ae0b334a2d4_20260922_040033"
+        "url": "https://www.clueso.io/pricing"
       }
     ],
     "firstSeen": "2026-09-22T06:06:50-07:00",
-    "lastReviewed": "2026-09-22T06:06:50-07:00"
+    "lastReviewed": "2026-12-17T06:04:45-08:00"
   },
   {
     "priority": "Medium",
@@ -9275,6 +9271,25 @@
     "postUrl": "https://throxy.com/",
     "firstSeen": "2026-10-28T06:02:40-07:00",
     "lastReviewed": "2026-10-28T06:02:40-07:00"
+  },
+  {
+    "priority": "Medium",
+    "aluma": "Could surface contractors requesting rental or shoring recommendations, but local relevance and platform coverage need validation before relying on it.",
+    "next": "Trial a small, capped search for merchants seeking a replacement 3PL. Check original posts, community rules, geography, and service fit; keep Review first enabled and Autopilot off. Review account permissions and retention before connecting social profiles. No unsolicited DMs or outbound replies without human approval, and keep separate brands/workspaces distinct.",
+    "name": "SideChime",
+    "category": "Sales / social buying-intent discovery",
+    "summary": "Social-listening agents find recommendation requests, switching intent, and other buyer questions, explain matches, and draft replies for review. Official pages list 25 free signup credits and a $49/month plan with 300 shared credits; each completed check consumes a credit even without matches. Surfaced in the December 17 assistant AI briefing and verified against official pages and the Product Hunt feed.",
+    "drprepper": "Potential source of merchants actively seeking a 3PL or help with fulfillment, returns, and warehouse capacity. Use original discussions to qualify fit for DR PREPPER USA rather than treating every mention as a sales lead.",
+    "toolUrl": "https://sidechime.tech/",
+    "postUrl": "https://www.producthunt.com/products/sidechime",
+    "extraLinks": [
+      {
+        "label": "Official pricing",
+        "url": "https://sidechime.com/pricing/"
+      }
+    ],
+    "firstSeen": "2026-12-17T06:04:45-08:00",
+    "lastReviewed": "2026-12-17T06:04:45-08:00"
   },
   {
     "priority": "High",
