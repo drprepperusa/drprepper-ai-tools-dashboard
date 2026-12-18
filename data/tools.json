@@ -7221,6 +7221,25 @@
     "lastReviewed": "2026-12-14T06:01:38-08:00"
   },
   {
+    "priority": "Medium",
+    "aluma": "May help find unanswered contractor rental inquiries while away from a desk; keep business identities and recipient selection distinct.",
+    "next": "Test the free plan on a dummy Gmail inbox with five synthetic 3PL inquiries. Measure missed follow-ups and check names, quantities, prices, and deadlines in every draft. Review Google permissions, AI providers, privacy, retention, and access revocation before real mail. No autonomous sending; human approval is required for outbound replies. Confirm iPhone fit before paying for Pro.",
+    "name": "Sunflower email / Sunny",
+    "category": "Email / follow-up triage",
+    "summary": "iPhone email app for Gmail and Google Workspace with Sunny-assisted search and reply drafting. Official pricing verified December 18: free for one inbox; Pro at $10/month adds Signal attention triage, unlimited inboxes, a unified inbox, and custom alerts. Surfaced in the December 18 assistant AI briefing.",
+    "drprepper": "Potential mobile triage for unanswered 3PL inquiries and supplier threads. Use it to surface follow-ups and prepare drafts, not to invent pricing, availability, delivery promises, or customer commitments.",
+    "toolUrl": "https://sunflower.me/docs/what-is-sunflower",
+    "postUrl": "https://sunflower.me/docs/pricing",
+    "extraLinks": [
+      {
+        "label": "Official pricing",
+        "url": "https://sunflower.me/docs/pricing"
+      }
+    ],
+    "firstSeen": "2026-12-18T06:04:28-08:00",
+    "lastReviewed": "2026-12-18T06:04:28-08:00"
+  },
+  {
     "priority": "High",
     "aluma": "Useful if Aluma has old project, contractor, bid, or vendor correspondence trapped in PST/OST archives; use it only for lookup/export into the proper source-of-truth system, not as a new records database.",
     "next": "Pilot with one non-sensitive archive first. Confirm local-only behavior, export formats, search quality, attachment handling, and retention before opening customer/vendor mail archives; do not upload private mail to third-party converters.",
@@ -8487,6 +8506,19 @@
     "toolUrl": "https://www.ebay.com/help/selling/selling-tools/research?id=4853",
     "firstSeen": "2026-12-08T06:05:35-08:00",
     "lastReviewed": "2026-12-08T06:05:35-08:00"
+  },
+  {
+    "priority": "Watch",
+    "aluma": "Could help draft rental-project meeting briefs and action lists, with human confirmation of quantities, dates, and commitments.",
+    "next": "Try a dummy internal planning call and deliberately interrupt to correct a date and quantity. Check final notes against the corrections. Verify model/provider compatibility, recording consent, retention, pricing, and app permissions first. Keep customer data and production systems disconnected; require approval before any email, document write, or external commitment.",
+    "name": "Kea by Heard Labs",
+    "category": "Meeting agents / collaborative planning",
+    "summary": "Conversational agent platform that listens while speaking, supports interruptions, and works with a shared canvas. Official homepage describes Google Meet and Slack participation plus document and workflow updates. Discussed in the December 18 assistant AI briefing; official homepage verified. Free to start; paid rates and usage limits need verification.",
+    "drprepper": "Potential planning aid for warehouse SOP discussions and PrepShip/client-portal handoffs, especially capturing corrected dates and responsibilities during a call. Meeting output is a draft, not authoritative shipping, billing, or inventory state.",
+    "toolUrl": "https://joinkea.com/",
+    "postUrl": "https://joinkea.com/",
+    "firstSeen": "2026-12-18T06:04:28-08:00",
+    "lastReviewed": "2026-12-18T06:04:28-08:00"
   },
   {
     "priority": "Medium",
