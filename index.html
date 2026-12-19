@@ -267,7 +267,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 18, 2026 · 6:04 AM PST</div>
+      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 19, 2026 · 6:02 AM PST</div>
       <h1>AI tools worth tracking for DR Prepper operations.</h1>
       <p class="subhead">A lightweight dashboard for tools, prompts, courses, repos, and source posts shared in chat — organized by how they could help fulfillment, landing pages, lead gen, client portal work, and internal automation.</p>
 
@@ -276,8 +276,8 @@
           <h2>Status</h2>
           <p>This dashboard is now generated from <code>data/tools.json</code> and refreshed by a scheduled Hermes job. Use this page as the living reference point.</p>
           <div class="status-row">
-            <div class="metric"><div class="num">561</div><div class="label">tracked entries</div></div>
-            <div class="metric"><div class="num">531</div><div class="label">categories</div></div>
+            <div class="metric"><div class="num">563</div><div class="label">tracked entries</div></div>
+            <div class="metric"><div class="num">533</div><div class="label">categories</div></div>
             <div class="metric"><div class="num">209</div><div class="label">high priority now</div></div>
           </div>
         </section>
@@ -7249,6 +7249,19 @@
       },
       {
             "priority": "Medium",
+            "aluma": "Could help draft rental inquiry follow-ups from approved project context; exclude sensitive jobsite and customer records until privacy controls are reviewed.",
+            "next": "Pilot with dummy conversations and an app exclusion list. Verify current pricing, model-provider data handling and capture permissions; require meeting consent and human review before sending replies. Do not grant authority to change orders, pricing or inventory.",
+            "name": "Inflow AI",
+            "category": "Desktop AI / contextual reply drafting",
+            "summary": "Mac and Windows desktop assistant that uses accessibility access to build a local work-context map and draft text across apps. Its official site describes opt-in meeting notes and permission-controlled MCP context sharing. Local memory does not mean fully local inference: writing requests go to the selected model provider.",
+            "drprepper": "Potential fit for drafting 3PL inquiry replies, supplier follow-ups and internal handoff notes without repeatedly copying context. Keep customer commitments and order facts grounded in canonical business systems rather than inferred desktop memory.",
+            "toolUrl": "https://stayinflowai.com",
+            "postUrl": "https://www.producthunt.com/products/meridian-16",
+            "firstSeen": "2026-12-19T06:02:29-08:00",
+            "lastReviewed": "2026-12-19T06:02:29-08:00"
+      },
+      {
+            "priority": "Medium",
             "aluma": "Could help with desktop-only estimating, PDF, or portal workflows if there is no API path, but Aluma quote/proposal truth should remain in canonical files/systems rather than GUI state.",
             "next": "Evaluate only in a local sandbox first. Check macOS Accessibility/Screen Recording permissions, deterministic waits, audit logs, failure modes, and a hard approval gate before using it near billing, postage, CRM, or customer data.",
             "name": "Winuse",
@@ -10645,6 +10658,19 @@
             "postUrl": "https://claude.com/resources/articles/claude-duet-waitlist-lifted",
             "firstSeen": "2026-12-12T06:02:10-08:00",
             "lastReviewed": "2026-12-12T06:02:10-08:00"
+      },
+      {
+            "priority": "Watch",
+            "aluma": "Possible fit for equipment-request or quote-process walkthroughs if a small demo proves accurate and useful.",
+            "next": "Verification needed: confirm homepage access, recording/upload privacy, export rights and current pricing before signup. Then test a 30-second dummy portal walkthrough, check every button and instruction against the real workflow, and require approval before publishing.",
+            "name": "Wandeo",
+            "category": "Product videos / onboarding demos",
+            "summary": "Product-video AI director surfaced in the assistant's Daily AI Intel briefing and independently listed in the Product Hunt feed. The briefing describes turning product links, documents or recordings into narrated demos; the official homepage could not be reverified in this run because HTTPS connections failed. Pricing and detailed capabilities need verification.",
+            "drprepper": "Candidate for short PrepShip or client-portal onboarding videos, such as how to submit an order, using a mock account rather than customer data.",
+            "toolUrl": "https://wandeo.ai",
+            "postUrl": "https://www.producthunt.com/products/wandeo",
+            "firstSeen": "2026-12-19T06:02:29-08:00",
+            "lastReviewed": "2026-12-19T06:02:29-08:00"
       },
       {
             "priority": "Watch",
