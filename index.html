@@ -267,7 +267,7 @@
 <body>
   <header>
     <div class="wrap">
-      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 20, 2026 · 6:02 AM PST</div>
+      <div class="eyebrow"><span class="pulse"></span>Living ops reference · last updated Dec 21, 2026 · 6:02 AM PST</div>
       <h1>AI tools worth tracking for DR Prepper operations.</h1>
       <p class="subhead">A lightweight dashboard for tools, prompts, courses, repos, and source posts shared in chat — organized by how they could help fulfillment, landing pages, lead gen, client portal work, and internal automation.</p>
 
@@ -276,8 +276,8 @@
           <h2>Status</h2>
           <p>This dashboard is now generated from <code>data/tools.json</code> and refreshed by a scheduled Hermes job. Use this page as the living reference point.</p>
           <div class="status-row">
-            <div class="metric"><div class="num">565</div><div class="label">tracked entries</div></div>
-            <div class="metric"><div class="num">535</div><div class="label">categories</div></div>
+            <div class="metric"><div class="num">567</div><div class="label">tracked entries</div></div>
+            <div class="metric"><div class="num">537</div><div class="label">categories</div></div>
             <div class="metric"><div class="num">209</div><div class="label">high priority now</div></div>
           </div>
         </section>
@@ -6933,6 +6933,19 @@
       },
       {
             "priority": "Medium",
+            "aluma": "Could test prospect-inquiry triage and follow-up workflows using fictional contractors and projects rather than live customer records.",
+            "next": "Verify access, pricing, supported API/MCP coverage, and data-retention controls. Build a synthetic missed-follow-up scenario and assert no unapproved send or state change; never upload production traces, credentials, or customer data without an approved privacy review.",
+            "name": "Hue",
+            "category": "Agent testing / simulated business apps",
+            "summary": "Developer platform for testing agents against stateful simulated business apps, including Gmail, Notion, and Slack. Supports generated worlds, reconstruction from traces, run inspection, and evaluation across agent versions; the agent runs in its own process while Hue hosts the simulated apps.",
+            "drprepper": "Could rehearse sales follow-up and internal coordination agents against synthetic inboxes before exposing real accounts. Simulation results supplement, rather than replace, exact-version application tests and release evidence for PrepShip or the client portal.",
+            "toolUrl": "https://hue.run/",
+            "postUrl": "https://hue.run/",
+            "firstSeen": "2026-12-21T06:02:01-08:00",
+            "lastReviewed": "2026-12-21T06:02:01-08:00"
+      },
+      {
+            "priority": "Medium",
             "aluma": "Could help manage agent work on lead-gen scripts, proposal dashboards, or internal admin tools when multiple repos/tasks are active.",
             "next": "Test on a non-production repo first; confirm .grindignore/secrets behavior, review diffs manually, and keep production deploys behind normal PR review.",
             "name": "Backgrind",
@@ -7984,6 +7997,19 @@
             "postUrl": "https://sell.amazon.com/blog/how-to-boost-amazon-listings",
             "firstSeen": "2026-06-24T06:05:48-07:00",
             "lastReviewed": "2026-06-24T06:05:48-07:00"
+      },
+      {
+            "priority": "Medium",
+            "aluma": "Potential fit for rental/project coordination calls and tracking promised follow-ups, subject to participant consent and access limits.",
+            "next": "Pilot on a non-sensitive internal meeting with all participants' consent. Verify recording retention, deletion, owner-only invocation, and integration permissions; disable business writes and require review before outbound messages, quotes, orders, or operational updates.",
+            "name": "Botato",
+            "category": "Meeting agents / action-item capture",
+            "summary": "Brings an existing agent, including Hermes, into Google Meet and Microsoft Teams for questions, spoken/chat answers, screen-shared reports, transcripts, and action items. Official site lists three free meetings, then $10/month or $99/year; Zoom is described as coming soon.",
+            "drprepper": "Could capture supplier-call commitments and internal fulfillment decisions without moving staff into a separate note-taking workflow. Meeting statements remain proposals, not approved purchasing, pricing, or shipping instructions.",
+            "toolUrl": "https://bota.to/",
+            "postUrl": "https://bota.to/",
+            "firstSeen": "2026-12-21T06:02:01-08:00",
+            "lastReviewed": "2026-12-21T06:02:01-08:00"
       },
       {
             "priority": "Medium",
