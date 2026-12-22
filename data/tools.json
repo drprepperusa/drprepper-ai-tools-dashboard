@@ -7044,6 +7044,19 @@
     "lastReviewed": "2026-10-19T06:01:37-07:00"
   },
   {
+    "priority": "Medium",
+    "aluma": "Potential fit for researching an authorized internal website or automation repository; no need to grant access to unrelated projects.",
+    "next": "Pilot on one approved repository using selected-repository access and required organization approval. Review account data-use settings before exposing private code, request file citations, and verify conclusions against exact commits and executed tests. Do not include private code or repository details in shared task links; keep writes and deployments in the existing reviewed workflow.",
+    "name": "ChatGPT GitHub connector — read-only repository research",
+    "category": "Development / repository research",
+    "summary": "Connect authorized GitHub repositories to ChatGPT to search, analyze, and cite code and documentation on demand. The connector is read-only; availability varies by plan and product surface, and it does not create a synced repository index.",
+    "drprepper": "Useful for understanding PrepShip and client-portal code paths, tracing backend ownership, and preparing architecture questions before developer handoff. Repository answers support investigation, not proof that tests passed or a deployment is correct.",
+    "toolUrl": "https://chatgpt.com/",
+    "postUrl": "https://help.openai.com/en/articles/11145903-connecting-github-to-chatgpt",
+    "firstSeen": "2026-12-22T06:03:17-08:00",
+    "lastReviewed": "2026-12-22T06:03:17-08:00"
+  },
+  {
     "priority": "High",
     "aluma": "Useful for extracting project packets, quotes, permits, equipment docs, supplier PDFs, and bid paperwork into reviewable fields, with human approval for engineering, schedule, capacity, price, or compliance claims.",
     "next": "Run a small benchmark on redacted/sample BOLs, invoices, and rate sheets against current PDF/OCR tooling. Track field accuracy, confidence usefulness, layout recovery, cost per batch, and whether output can feed existing exception-review workflows.",
